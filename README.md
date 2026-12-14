@@ -30,64 +30,64 @@ File ini mengimplementasikan beberapa tag HTML beserta dengan atributnya sebagai
 
 - `<html lang="id"`
 
-  merupakan tag pembuka yang menandai sebuah html. atribut lang menjelaskan bahasa apa yang ditampilkan pada konten.
+  Merupakan tag pembuka yang menandai sebuah html. atribut lang menjelaskan bahasa apa yang ditampilkan pada konten.
 
 ### Head
 
 - `<meta name="description" ... />`
 
-  merupakan tag yang menjelaskan garis besar dari halaman tersebut.
+  Merupakan tag yang menjelaskan garis besar dari halaman tersebut.
 
 - `<meta charset="UTF-8" />`
 
-  merupakan tag untuk menandai set karakter yang digunakan di halaman tersebut.
+  Merupakan tag untuk menandai set karakter yang digunakan di halaman tersebut.
 
 - `<meta name="viewport" ... />`
 
-  merupakan tag untuk mempersiapkan halaman HTML yang responsif berdasarkan ukuran layar.
+  Merupakan tag untuk mempersiapkan halaman HTML yang responsif berdasarkan ukuran layar.
 
 - `<title></title>`
 
-  merupakan tag yang akan menampilkan teks pada tab browser saat halaman diakses.
+  Merupakan tag yang akan menampilkan teks pada tab browser saat halaman diakses.
 
 ### Body
 
 - `<h1></h1>`
 
-  merupakan tag yang menandai header utama.
+  Merupakan tag yang menandai header utama.
 
 - `<h2></h2>`
 
-  merupakan tag yang menandai sub-header
+  Merupakan tag yang menandai sub-header
 
 - `<p></p>`
 
-  merupakan tag yang menandai sebuah paragraf utuh.
+  Merupakan tag yang menandai sebuah paragraf utuh.
 
 - `<a href="" ... ></a>`
 
-  merupakan tag untuk menyisipkan link yang saat ditekan mampu berpindah ke halaman lain. Jika menggunakan atribut `target="_blank"`, maka tab baru pada browser akan dibuat.
+  Merupakan tag untuk menyisipkan link yang saat ditekan mampu berpindah ke halaman lain. Jika menggunakan atribut `target="_blank"`, maka tab baru pada browser akan dibuat.
 
 - `<i></i>`
 
-  merupakan tag untuk memiringkan teks.
+  Merupakan tag untuk memiringkan teks.
 
 - `<b></b>`
 
-  merupakan tag untuk menebalkan teks.
+  Merupakan tag untuk menebalkan teks.
 
 - `<em></em>`
 
-  merupakan tag untuk melakukan penekanan dengan cara dimiringkan.
+  Merupakan tag untuk melakukan penekanan dengan cara dimiringkan.
 
 - `<strong></strong>`
 
-  merupakan tag untuk melakukan penekanan dengan cara ditebalkan.
+  Merupakan tag untuk melakukan penekanan dengan cara ditebalkan.
 
 - `<mark></mark>`
 
-  merupakan tag untuk menambahkan _highlight_ pada teks.
+  Merupakan tag untuk menambahkan _highlight_ pada teks.
 
 - `<br>`
 
-  merupakan tag untuk pindah ke line baru.
+  Merupakan tag untuk pindah ke line baru.
