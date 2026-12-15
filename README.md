@@ -145,3 +145,37 @@ File ini mengimplementasikan beberapa tag HTML beserta dengan atributnya sebagai
 - `type=""`
 
   Atribut milik `ol` untuk menentukan jenis nomor yang akan digunakan.
+
+## CSS
+
+- `text-align`
+
+  Mampu mengubah perataan teks.
+
+- `background-color`
+
+  Mampu memberikan warna pada latar belakang.
+
+- `color`
+
+  Mampu memberikan warna pada teks.
+
+- `font-size`
+
+  Mampu mengubah ukuran teks.
+
+- `font-weight`
+
+  Mampu mengubah tebal teks.
+
+- `font-style`
+
+  Mampu mengubah gaya teks.
+
+- `text-decoration`
+
+  Mampu mengubah atau memberikan dekorasi pada teks.
+
+- `width`
+
+  Mampu mengubah ukuran lebar pada gambar atau layout.
